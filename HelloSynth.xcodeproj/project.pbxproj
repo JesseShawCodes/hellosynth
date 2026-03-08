@@ -6,9 +6,59 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		65694C112F574FB6000A29FF /* HelloSynthAU.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 65694BE82F574FB6000A29FF /* HelloSynthAU.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		65694C0F2F574FB6000A29FF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 65694BCE2F574DCB000A29FF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 65694BE72F574FB6000A29FF;
+			remoteInfo = HelloSynthAU;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		65694C172F574FB6000A29FF /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				65694C112F574FB6000A29FF /* HelloSynthAU.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		65694BD62F574DCB000A29FF /* HelloSynth.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HelloSynth.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		65694BE82F574FB6000A29FF /* HelloSynthAU.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HelloSynthAU.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		65694C122F574FB6000A29FF /* Exceptions for "HelloSynthAU" folder in "HelloSynthAU" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 65694BE72F574FB6000A29FF /* HelloSynthAU */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		65694C162F574FB6000A29FF /* Exceptions for "HelloSynthAU" folder in "Copy Bundle Resources" phase from "HelloSynthAU" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 65694BE62F574FB6000A29FF /* Resources */;
+			membershipExceptions = (
+				Common/DSP/HelloSynthAUAUProcessHelper.hpp,
+				DSP/HelloSynthAUDSPKernel.hpp,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		65694BD82F574DCB000A29FF /* HelloSynth */ = {
@@ -16,10 +66,26 @@
 			path = HelloSynth;
 			sourceTree = "<group>";
 		};
+		65694BE92F574FB6000A29FF /* HelloSynthAU */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				65694C122F574FB6000A29FF /* Exceptions for "HelloSynthAU" folder in "HelloSynthAU" target */,
+				65694C162F574FB6000A29FF /* Exceptions for "HelloSynthAU" folder in "Copy Bundle Resources" phase from "HelloSynthAU" target */,
+			);
+			path = HelloSynthAU;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		65694BD32F574DCB000A29FF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		65694BE52F574FB6000A29FF /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +99,7 @@
 			isa = PBXGroup;
 			children = (
 				65694BD82F574DCB000A29FF /* HelloSynth */,
+				65694BE92F574FB6000A29FF /* HelloSynthAU */,
 				65694BD72F574DCB000A29FF /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +108,7 @@
 			isa = PBXGroup;
 			children = (
 				65694BD62F574DCB000A29FF /* HelloSynth.app */,
+				65694BE82F574FB6000A29FF /* HelloSynthAU.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,10 +123,12 @@
 				65694BD22F574DCB000A29FF /* Sources */,
 				65694BD32F574DCB000A29FF /* Frameworks */,
 				65694BD42F574DCB000A29FF /* Resources */,
+				65694C172F574FB6000A29FF /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				65694C102F574FB6000A29FF /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				65694BD82F574DCB000A29FF /* HelloSynth */,
@@ -69,6 +139,28 @@
 			productName = HelloSynth;
 			productReference = 65694BD62F574DCB000A29FF /* HelloSynth.app */;
 			productType = "com.apple.product-type.application";
+		};
+		65694BE72F574FB6000A29FF /* HelloSynthAU */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 65694C132F574FB6000A29FF /* Build configuration list for PBXNativeTarget "HelloSynthAU" */;
+			buildPhases = (
+				65694BE42F574FB6000A29FF /* Sources */,
+				65694BE52F574FB6000A29FF /* Frameworks */,
+				65694BE62F574FB6000A29FF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				65694BE92F574FB6000A29FF /* HelloSynthAU */,
+			);
+			name = HelloSynthAU;
+			packageProductDependencies = (
+			);
+			productName = HelloSynthAU;
+			productReference = 65694BE82F574FB6000A29FF /* HelloSynthAU.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +173,9 @@
 				LastUpgradeCheck = 2630;
 				TargetAttributes = {
 					65694BD52F574DCB000A29FF = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					65694BE72F574FB6000A29FF = {
 						CreatedOnToolsVersion = 26.3;
 					};
 				};
@@ -100,12 +195,20 @@
 			projectRoot = "";
 			targets = (
 				65694BD52F574DCB000A29FF /* HelloSynth */,
+				65694BE72F574FB6000A29FF /* HelloSynthAU */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		65694BD42F574DCB000A29FF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		65694BE62F574FB6000A29FF /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +225,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		65694BE42F574FB6000A29FF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		65694C102F574FB6000A29FF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 65694BE72F574FB6000A29FF /* HelloSynthAU */;
+			targetProxy = 65694C0F2F574FB6000A29FF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		65694BDF2F574DCC000A29FF /* Debug */ = {
@@ -306,6 +424,92 @@
 			};
 			name = Release;
 		};
+		65694C142F574FB6000A29FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HelloSynthAU/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HelloSynthAU;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.JesseShawCodes.HelloSynth.HelloSynthAU;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "HelloSynthAU/Common/HelloSynthAU-Bridging-Header.h";
+				SWIFT_OBJC_INTEROP_MODE = objcxx;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		65694C152F574FB6000A29FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HelloSynthAU/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HelloSynthAU;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.JesseShawCodes.HelloSynth.HelloSynthAU;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "HelloSynthAU/Common/HelloSynthAU-Bridging-Header.h";
+				SWIFT_OBJC_INTEROP_MODE = objcxx;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -323,6 +527,15 @@
 			buildConfigurations = (
 				65694BE22F574DCC000A29FF /* Debug */,
 				65694BE32F574DCC000A29FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		65694C132F574FB6000A29FF /* Build configuration list for PBXNativeTarget "HelloSynthAU" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65694C142F574FB6000A29FF /* Debug */,
+				65694C152F574FB6000A29FF /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
